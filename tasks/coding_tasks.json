@@ -1,0 +1,70 @@
+[
+  {
+    "id": "reverse_words",
+    "prompt": "Write a Python function `reverse_words(s: str) -> str` that reverses the order of words in a sentence. Words are separated by one or more spaces. The result must have single spaces and no leading or trailing spaces.",
+    "function": "reverse_words",
+    "tests": [
+      {"args": ["hello world"], "expected": "world hello"},
+      {"args": ["  the sky   is blue  "], "expected": "blue is sky the"},
+      {"args": [""], "expected": ""},
+      {"args": ["one"], "expected": "one"}
+    ]
+  },
+  {
+    "id": "second_largest",
+    "prompt": "Write a Python function `second_largest(nums: list[int]) -> int | None` that returns the second largest distinct value in the list, or None if it does not exist.",
+    "function": "second_largest",
+    "tests": [
+      {"args": [[3, 1, 4, 1, 5]], "expected": 4},
+      {"args": [[5, 5, 5]], "expected": null},
+      {"args": [[]], "expected": null},
+      {"args": [[-2, -1]], "expected": -2},
+      {"args": [[7]], "expected": null}
+    ]
+  },
+  {
+    "id": "is_valid_brackets",
+    "prompt": "Write a Python function `is_valid_brackets(s: str) -> bool` that returns True if every bracket in s ('()', '[]', '{}') is closed in the correct order. Other characters are ignored.",
+    "function": "is_valid_brackets",
+    "tests": [
+      {"args": ["()[]{}"], "expected": true},
+      {"args": ["([{}])"], "expected": true},
+      {"args": ["(]"], "expected": false},
+      {"args": ["(("], "expected": false},
+      {"args": [""], "expected": true},
+      {"args": ["a(b)c]"], "expected": false}
+    ]
+  },
+  {
+    "id": "group_anagrams",
+    "prompt": "Write a Python function `group_anagrams(words: list[str]) -> list[list[str]]` that groups words that are anagrams of each other. Sort the words inside each group, then sort the groups by their first word.",
+    "function": "group_anagrams",
+    "tests": [
+      {"args": [["eat", "tea", "tan", "ate", "nat", "bat"]], "expected": [["ate", "eat", "tea"], ["bat"], ["nat", "tan"]]},
+      {"args": [[]], "expected": []},
+      {"args": [["a"]], "expected": [["a"]]}
+    ]
+  },
+  {
+    "id": "merge_intervals",
+    "prompt": "Write a Python function `merge_intervals(intervals: list[list[int]]) -> list[list[int]]` that merges all overlapping or touching intervals and returns them sorted by start.",
+    "function": "merge_intervals",
+    "tests": [
+      {"args": [[[1, 3], [2, 6], [8, 10], [15, 18]]], "expected": [[1, 6], [8, 10], [15, 18]]},
+      {"args": [[[1, 4], [4, 5]]], "expected": [[1, 5]]},
+      {"args": [[[5, 7], [1, 2]]], "expected": [[1, 2], [5, 7]]},
+      {"args": [[]], "expected": []}
+    ]
+  },
+  {
+    "id": "fizzbuzz_sum",
+    "prompt": "Write a Python function `multiples_sum(n: int) -> int` that returns the sum of all numbers below n that are multiples of 3 or 5. Return 0 for n <= 0.",
+    "function": "multiples_sum",
+    "tests": [
+      {"args": [10], "expected": 23},
+      {"args": [0], "expected": 0},
+      {"args": [-5], "expected": 0},
+      {"args": [16], "expected": 60}
+    ]
+  }
+]
